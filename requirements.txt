@@ -1,0 +1,10 @@
+# Vanna 2.0 with Pinecone and ClickHouse
+vanna[anthropic,fastapi,clickhouse]>=2.0.0
+clickhouse-driver>=0.2.0  # For native protocol support (port 9000)
+pinecone>=5.0.0
+python-dotenv>=1.0.0
+pandas>=2.0.0
+openai>=1.0.0  # For embeddings API
+numpy>=1.24.0
+uvicorn>=0.24.0
+requests>=2.31.0  # For Metabase API calls

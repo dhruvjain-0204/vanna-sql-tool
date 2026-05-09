@@ -1,0 +1,6 @@
+# List of tables to extract schema for (one per line)
+# Lines starting with # are comments and will be ignored
+# Example:
+# postgres_accounts
+# postgres_contacts
+# postgres_conv_conversations

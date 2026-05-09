@@ -1,0 +1,28 @@
+# RAG table allowlist
+# Only these tables will be eligible for DDL/documentation retrieval filters.
+# One table name per line.
+
+postgres_billing_attendances_raw
+postgres_custom_field_values_raw
+postgres_hd_messages
+postgres_inboxes
+postgres_labels_raw
+postgres_templates_raw
+postgres_users
+postgres2_bot_analytics_raw
+postgres2_bot_csat_raw
+postgres2_bot_failing_data_raw
+postgres2_pre_purchase_ab_test_raw
+postgres_custom_field_values
+postgres_custom_fields
+postgres_fb_account_account_raw
+postgres_lk2_store_ordermodel_raw
+postgres_lk2_store_productcollectionmodel_raw
+postgres_lk_account_accountproperties_raw
+postgres_lk_pre_purchase_ab_test_raw
+postgres_lk_revenue_attribution_raw
+mongo_broadcast_activity_aggregations_raw
+voice_voice_call_metrics_raw
+dim_conversation_overview
+dim_agent_overview
+
